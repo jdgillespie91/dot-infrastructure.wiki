@@ -1,0 +1,9 @@
+tech debt
+=========
+
+As I progress through my tasks_, I am resolving issues in a way that is likely not best practice. I will track these here and come up with a plan for addressing them when I have a better sense of the big picture.
+
+* Authentication in GoCD
+So far, I have created two users; *jdgillespie91* and *slack*. The first is the admin but I'm not sure of the difference in roles. Further, they are using local file authentication which is outdated. I should move over to OAuth and set up the users as required. Note that the Slack user is solely for the webhook integration.
+
+.. _tasks: https://trello.com/b/pc9jv2Gj/jakegillespie-me 
